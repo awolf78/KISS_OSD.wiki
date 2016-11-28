@@ -30,7 +30,18 @@ Welcome to the KISS_OSD wiki!
   * Go "BACK" and select "SAVE+EXIT".
   * Now you should be able to display more or less OSD items by turning the DV control. 
 
-* Changing the order of the 
+* Changing the order of the OSD items displayed
+  * Open the KISS_OSD.ino file in Arduino.
+  * Go to line 79 or the line which starts with "static int16_t DISPLAY_NICKNAME_DV".
+  * There is a description above that line explaining how to change the order.
+  * You basically setup your order by using values from 0-10.
+  * When you are finished, you need to upload KISS_OSD again using the FTDI.
+
+* Tuning
+  * Please take a special note that this feature will not work with current KISS FC versions released on the flyduino page (as of 11/28/2016). You will be able to see your PIDs and Rate, but you cannot change them (yet). 
+    * Why? To make this work, the KISS FC FW needs to allow saving of the settings with a battery connected. This is being thoroughly tested at the moment and if there are no issues flyduino might release the FW to the public. All you need to do then is update your KISS FC firmware that will allow saving while a battery is connected - and you can change your PIDs with the OSD as well :)
+  * Please do not change the PIDs/Rates if you do not know what they are and what they are doing.
+  * Once (or if) the updated KISS FC FW comes out, you will hear a single beep (if you have a buzzer connected to the KISS FC) after selecting SAVE+EXIT" on the KISS OSD. That confirmes that the KISS FC has received the changes and saved them.
 
 **Troubleshooting**
 * OSD does not display anything
@@ -47,4 +58,4 @@ Welcome to the KISS_OSD wiki!
   * Do you have the telemetry wires connected and are they working?
 
 * The font is small on my screen / I need new glasses, but haven't gotten them yet
-  * Go in the KISS OSD menu, go to "DISPLAY", and change the "FONT SIZE" to "LARGE"
+  * Go in the KISS OSD menu, go to "DISPLAY", and change the "FONT SIZE" to "LARGE".
