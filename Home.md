@@ -1,6 +1,6 @@
 Welcome to the KISS_OSD wiki!
 
-**Hardware installation of the (micro) minimOSD - general tips and tricks**
+# **Hardware installation of the (micro) minimOSD - general tips and tricks**
 * Try to keep your vtx gear (Antenna, vTx, OSD) on the top plate - so it is as far away as possible from the noisy ESCs
 * Get a 470uF 10V capacitor and solder it directly on the 5V input of the micro minimOSD
   * Why? The MAX7456 chip is very sensitive to voltage drops and you can loose the OSD (happened to me when I landed or crashed)
