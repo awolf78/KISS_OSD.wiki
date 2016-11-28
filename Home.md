@@ -11,7 +11,7 @@ Welcome to the KISS_OSD wiki!
 ![](http://kiss.flyduino.net/wp-content/uploads/2016/04/KISSFC_OSD.jpg)
 ![](http://dronesdecarreras.com/wp-content/uploads/2015/10/Micro-MinimOSD2.png)
 
-**Software installation**
+## **Software installation**
 * Download and install Arduino 1.6.13
   * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
@@ -25,7 +25,7 @@ Welcome to the KISS_OSD wiki!
 * NOW: Go to the KISS_OSD folder and upload it.
 * Done!
 
-**Setup of KISS OSD**
+### **Setup of KISS OSD**
 * Digital Volume (DV) control to make the OSD more or less busy:
   * On your radio, set the DV control (also called knob) to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. 
   * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being volume all the way down, and 2000 all the way up.
@@ -53,7 +53,7 @@ Welcome to the KISS_OSD wiki!
   * Please do not change the PIDs/Rates if you do not know what they are and what they are doing.
   * Once (or if) the updated KISS FC FW comes out, you will hear a single beep (if you have a buzzer connected to the KISS FC) after selecting SAVE+EXIT" on the KISS OSD. That confirmes that the KISS FC has received the changes and saved them.
 
-**Troubleshooting**
+#### **Troubleshooting**
 * OSD does not display anything
   * Did you use the correct version (NTSC or PAL)?
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
