@@ -19,7 +19,8 @@ Welcome to the KISS_OSD wiki!
 * Unpack the entire zip into a folder
 * Go to the MW_OSD folder first! Open MW_OSD.ino and flash that to your (micro) minimOSD.
   * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
-  * Select the COM port for your FTDI under Tools->Port in Arduino
+  * Select "ATmega 328 (5V, 16Mhz) under Tools->Processor
+  * Select the COM port for your FTDI under Tools->Port
   * Select Sketch->Upload to upload to the minimOSD
 * Even more important: Now we need to connect a battery. The FTDI won't supply enough juice to flash the font properly - that is what MW_OSD will do after you plugged the battery in. You will see the green LED flashing, staying on for a while, flashing and then finally staying off. Takes about 30 seconds and once the green LED is off you can disconnect the battery.
 * NOW: Go to the KISS_OSD folder and upload it.
