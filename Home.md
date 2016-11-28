@@ -13,7 +13,7 @@ Welcome to the KISS_OSD wiki!
 
 **Software installation**
 * Download and install Arduino 1.6.13
-  * V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
+  * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
 * Download the appropiate KISS_OSD version (PAL or NTSC)
 * Unpack the entire zip into a folder
