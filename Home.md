@@ -1,6 +1,6 @@
 Welcome to the KISS_OSD wiki!
 
-# **Hardware installation of the (micro) minimOSD - general tips and tricks**
+## **Hardware installation of the (micro) minimOSD - general tips and tricks**
 * Try to keep your vtx gear (Antenna, vTx, OSD) on the top plate - so it is as far away as possible from the noisy ESCs
 * Get a 470uF 10V capacitor and solder it directly on the 5V input of the micro minimOSD
   * Why? The MAX7456 chip is very sensitive to voltage drops and you can loose the OSD (happened to me when I landed or crashed)
@@ -25,7 +25,7 @@ Welcome to the KISS_OSD wiki!
 * NOW: Go to the KISS_OSD folder and upload it.
 * Done!
 
-### **Setup of KISS OSD**
+## **Setup of KISS OSD**
 * Digital Volume (DV) control to make the OSD more or less busy:
   * On your radio, set the DV control (also called knob) to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. 
   * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being volume all the way down, and 2000 all the way up.
@@ -53,7 +53,7 @@ Welcome to the KISS_OSD wiki!
   * Please do not change the PIDs/Rates if you do not know what they are and what they are doing.
   * Once (or if) the updated KISS FC FW comes out, you will hear a single beep (if you have a buzzer connected to the KISS FC) after selecting SAVE+EXIT" on the KISS OSD. That confirmes that the KISS FC has received the changes and saved them.
 
-#### **Troubleshooting**
+## **Troubleshooting**
 * OSD does not display anything
   * Did you use the correct version (NTSC or PAL)?
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
