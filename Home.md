@@ -1,0 +1,36 @@
+Welcome to the KISS_OSD wiki!
+
+**Hardware installation of the (micro) minimOSD - general tips and tricks**
+* Try to keep your vtx gear (Antenna, vTx, OSD) on the top plate - so it is as far away as possible from the noisy ESCs
+* Get a 470uF 10V capacitor and solder it directly on the 5V input of the micro minimOSD
+** Why? The MAX7456 chip is very sensitive to voltage drops and you can loose the OSD (happened to me when I landed or crashed)
+** If all else fails: You can try to manually recovery the OSD by moving both sticks to the bottom left for about 3-5 seconds. If the OSD managed to recover, you can see the menu. Only works with V2.1 and higher.
+* Avoid ground loops. Don't be lazy, solder on the ground as shown below. vTx, camera and OSD have to be on the same ground - anything else won't work or won't look pretty.
+* Solder right angle pins on the update pins (DTR, RX, TX, etc.). This will make it much easier to update the OSD with new FW in the future. Attach it on the top plate in a way so you can plug in your FTDI easily. 
+
+![](http://kiss.flyduino.net/wp-content/uploads/2016/04/KISSFC_OSD.jpg)
+![](http://dronesdecarreras.com/wp-content/uploads/2015/10/Micro-MinimOSD2.png)
+
+**Software installation**
+* Download and install Arduino 1.6.13
+** V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
+** There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
+* Download the appropiate KISS_OSD version (PAL or NTSC)
+* Unpack the entire zip into a folder
+* Go to the MW_OSD folder first! Open MW_OSD.ino and flash that to your (micro) minimOSD.
+* Even more important: Now we need to connect a battery. The FTDI won't supply enough juice to flash the font properly - that is what MW_OSD will do after you plugged the battery in. You will see the green LED flashing, staying on for a while, flashing and then finally staying off. Takes about 30 seconds and once the green LED is off you can disconnect the battery.
+* NOW: Go to the KISS_OSD folder and upload it.
+
+**Troubleshooting**
+* OSD does not display anything
+** Did you use the correct version (NTSC or PAL)?
+** Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
+** Did you install a newer version of the KSS FC (not a release, like a pre-release that sometimes floats around)? Try downloading the latest master and install that - otherwise send me a message and the FC version you are using.
+
+* I get all kinds of weird symbols on my screen
+** You do not have the correct font installed. Upload MW_OSD and connect a battery as described under "Software installation"
+
+* OSD works, but most of my stats are zero
+** Does your ESC telemetry work? 
+** Are you using KISS 24RE ESCs? 
+** Do you have the telemetry wires connected and are they working?
