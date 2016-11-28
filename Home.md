@@ -37,6 +37,13 @@ Welcome to the KISS_OSD wiki!
   * You basically setup your order by using values from 0-10.
   * When you are finished, you need to upload KISS_OSD again using the FTDI.
 
+* Battery setup
+  * Yaw to the right and hold. Roll right or left to select the battery size you are running.
+    * Arm on yaw users: you must go through the menu to change your battery setup. 
+  * You can change the pre-defined battery sizes by pitching up and down.
+  * Once the battery reaches a certain percentage it will start blinking in the lower half of the screen.
+    * You can turn this on and off under "BATTERY" in the OSD menu and you can change the percentage.  
+
 * Tuning
   * Please take a special note that this feature will not work with current KISS FC versions released on the flyduino page (as of 11/28/2016). You will be able to see your PIDs and Rate, but you cannot change them (yet). 
     * Why? To make this work, the KISS FC FW needs to allow saving of the settings with a battery connected. This is being thoroughly tested at the moment and if there are no issues flyduino might release the FW to the public. All you need to do then is update your KISS FC firmware that will allow saving while a battery is connected - and you can change your PIDs with the OSD as well :)
