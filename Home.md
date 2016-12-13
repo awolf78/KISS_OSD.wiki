@@ -23,6 +23,8 @@ Welcome to the KISS_OSD wiki!
   * Select the COM port for your FTDI under Tools->Port
   * Select Sketch->Upload to upload to the minimOSD
 * Even more important: Now we need to connect a battery. The FTDI won't supply enough juice to flash the font properly - that is what MW_OSD will do after you plugged the battery in. You will see the green LED flashing, staying on for a while, flashing and then finally staying off. Takes about 30 seconds and once the green LED is off you can disconnect the battery.
+* THEN: Clear the EEPROM. Go to File->Examples->EEPROM->eeprom_clear
+  * A new Window opens in Arduino. Go to Sketch->Upload. Wait about 30 seconds.
 * NOW: Go to the KISS_OSD folder and upload it.
 * Done!
 
