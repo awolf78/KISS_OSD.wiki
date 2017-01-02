@@ -25,9 +25,9 @@ Welcome to the KISS_OSD wiki!
 * Fits great on a pod build. For Freestyle builds such as an Alien I would recommend desoldering the SMA on the board and soldering on a U.FL connector. There are plenty of U.FL to SMA/RP-SMA pigtails on the market you can order.
 
 ## **Software installation**
-# *Windows installation*
+### *Windows installation*
 
-# *Oldskool = Other OS installation*
+### *Oldskool = Other OS installation*
 * Download and install Arduino 1.6.13
   * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
