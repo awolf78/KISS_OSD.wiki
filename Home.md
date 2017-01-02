@@ -42,6 +42,7 @@ Welcome to the KISS_OSD wiki!
 * Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
 * Make sure you do not overheat your vTx!!!
 * You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
+  * There is NO BATTERY WARNING in the KISS OSD config tool!!!
 * In the same manner as explained above using XLoader to flash KISS OSD.
 * All done! Now, let's go fly :)
 
@@ -62,6 +63,7 @@ Welcome to the KISS_OSD wiki!
 * Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
 * Make sure you do not overheat your vTx!!!
 * You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
+  * There is NO BATTERY WARNING in the KISS OSD config tool!!!
 * In the same manner as explained above using Arduino to flash KISS OSD (KISS OSD.ino).
 * All done! Now, let's go fly :)
 
