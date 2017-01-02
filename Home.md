@@ -11,11 +11,27 @@ Welcome to the KISS_OSD wiki!
 ![](http://kiss.flyduino.net/wp-content/uploads/2016/04/KISSFC_OSD.jpg)
 ![](http://dronesdecarreras.com/wp-content/uploads/2015/10/Micro-MinimOSD2.png)
 
+## **Hardware installation of the Impulse RC vTx (taken from the Helix)**
+* Available here: http://impulserc.com/helix-video-transmitter-board
+  * Make sure you order the cables and the FTDI:
+    * http://impulserc.com/jst-sh-true-x-serial-jumper-cable-28awg
+    * http://impulserc.com/jst-zh-power-lead-26awg
+    * http://impulserc.com/usb-to-serial-adapter-helix
+  * You can also use your FTDI, but then order extra serial cables and be prepared for some extra soldering!
+* This is a great alternative to the micro minimOSD as it does the following:
+  * makes your build a lot cleaner
+  * you can change vTx channels with the OSD
+  * you can change between 3 power settings (25mW, 200mW and 500mW)
+* Fits great on a pod build. For Freestyle builds such as an Alien I would recommend desoldering the SMA on the board and soldering on a U.FL connector. There are plenty of U.FL to SMA/RP-SMA pigtails on the market you can order.
+
 ## **Software installation**
+# *Windows installation*
+
+# *Oldskool = Other OS installation*
 * Download and install Arduino 1.6.13
   * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
-* Download the appropiate KISS_OSD version (PAL or NTSC)
+* Download the appropriate KISS_OSD version (PAL or NTSC)
 * Unpack the entire zip into a folder
 * Go to the MW_OSD folder first! Open MW_OSD.ino and flash that to your (micro) minimOSD.
   * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
