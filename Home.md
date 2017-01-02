@@ -25,24 +25,45 @@ Welcome to the KISS_OSD wiki!
 * Fits great on a pod build. For Freestyle builds such as an Alien I would recommend desoldering the SMA on the board and soldering on a U.FL connector. There are plenty of U.FL to SMA/RP-SMA pigtails on the market you can order.
 
 ## **Software installation**
+
+### *General notes*
+* The Impulse RC version will NOT WORK on (micro) minimOSD hardware. It simply won't display anything. So please download the appropriate version. Thank you :)
+* WARNING: Keeping your vTx powered for longer periods of time may damage it. Take breaks (don't forget to save) or use a desk fan to create airflow around your vTx to cool it. Thank you.
+
 ### *Windows installation*
+* Go to the Windows folder of the NTSC or PAL version.
+* Go to the XLoader folder and double click XLoader.exe
+* Connect your FTDI to your OSD. 
+  * Impulse RC vTx users: Make sure you connect and disconnect your battery every time you connect the FTDI!
+* Click on the "..." symbol in XLoader and select the KISS OSD CONFIG tool first.
+* Select the com port in XLoader for your FTDI.
+* Click upload.
+* If you are unsure how to use XLoader, watch this: https://www.youtube.com/watch?v=aD3j_98H0gs
+* Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
+* Make sure you do not overheat your vTx!!!
+* You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
+* In the same manner as explained above using XLoader to flash KISS OSD.
+* All done! Now, let's go fly :)
+
 
 ### *Oldskool = Other OS installation*
 * Download and install Arduino 1.6.13
   * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
-* Download the appropriate KISS_OSD version (PAL or NTSC)
-* Unpack the entire zip into a folder
-* Go to the MW_OSD folder first! Open MW_OSD.ino and flash that to your (micro) minimOSD.
+* Go to the Other OS folder of the NTSC or PAL version.
+* Connect your FTDI to your laptop and OSD.
+  * Impulse RC vTx users: Make sure you connect and disconnect your battery every time you connect the FTDI!
+* Go to the KISS OSD CONFIG TOOL folder and open KISS OSD CONFIG TOOL.ino
+* Once Arduino has loaded, select the following options in Arduino:
   * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
   * Select "ATmega 328 (5V, 16Mhz) under Tools->Processor
   * Select the COM port for your FTDI under Tools->Port
-  * Select Sketch->Upload to upload to the minimOSD
-* Even more important: Now we need to connect a battery. The FTDI won't supply enough juice to flash the font properly - that is what MW_OSD will do after you plugged the battery in. You will see the green LED flashing, staying on for a while, flashing and then finally staying off. Takes about 30 seconds and once the green LED is off you can disconnect the battery.
-* THEN: Clear the EEPROM. Go to File->Examples->EEPROM->eeprom_clear
-  * A new Window opens in Arduino. Go to Sketch->Upload. Wait about 30 seconds.
-* NOW: Go to the KISS_OSD folder and upload it.
-* Done!
+  * Select Sketch->Upload to upload to the OSD
+* Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
+* Make sure you do not overheat your vTx!!!
+* You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
+* In the same manner as explained above using Arduino to flash KISS OSD (KISS OSD.ino).
+* All done! Now, let's go fly :)
 
 ## **Setup of KISS OSD**
 * Digital Volume (DV) control to make the OSD more or less busy:
@@ -51,13 +72,6 @@ Welcome to the KISS_OSD wiki!
   * Enter the menu on the KISS OSD (yaw left for more than 3 seconds). Go to "DISPLAY" and select the appropriate channel (AUX1 = channel 5, AUX2 = 6, etc.).
   * Go "BACK" and select "SAVE+EXIT".
   * Now you should be able to display more or less OSD items by turning the DV control. 
-
-* Changing the order of the OSD items displayed
-  * Open the KISS_OSD.ino file in Arduino.
-  * Go to line 79 or the line which starts with "static int16_t DISPLAY_NICKNAME_DV".
-  * There is a description above that line explaining how to change the order.
-  * You basically setup your order by using values from 0-10.
-  * When you are finished, you need to upload KISS_OSD again using the FTDI.
 
 * Battery setup
   * Yaw to the right and hold. Roll right or left to select the battery size you are running.
