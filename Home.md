@@ -23,6 +23,7 @@ Welcome to the KISS_OSD wiki!
   * you can change vTx channels with the OSD
   * you can change between 3 power settings (25mW, 200mW and 500mW)
 * Fits great on a pod build. For Freestyle builds such as an Alien I would recommend desoldering the SMA on the board and soldering on a U.FL connector. There are plenty of U.FL to SMA/RP-SMA pigtails on the market you can order.
+![](https://redirect.viglink.com/?format=go&jsonp=vglnk_148381860660014&key=8a24c98a696b4e5723db293f62190b87&libId=ixnna82m010004o4000DAsq94nn2l8axq&loc=https%3A%2F%2Fwww.rcgroups.com%2Fforums%2Fshowthread.php%3F2806289-KISS-OSD-Firmware-new-versions-posted-here&v=1&out=https%3A%2F%2Fstatic.rcgroups.net%2Fforums%2Fattachments%2F6%2F5%2F4%2F0%2F8%2F7%2Fa9655754-193-KISS%2520Impulse%2520RC%2520vTx.png&title=KISS%20OSD%20Firmware%20-%20new%20versions%20posted%20here%20-%20RC%20Groups&txt=)
 
 ## **Software installation**
 
