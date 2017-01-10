@@ -1,5 +1,10 @@
 Welcome to the KISS_OSD wiki!
 
+If you find any issues with this Wiki or you have an issue installing the Firmware, please open an issue here:
+[Github Issues](https://github.com/awolf78/KISS_OSD/issues)
+Alternatively you can contact me through youtube:
+[Youtube](https://www.youtube.com/watch?v=XR2UEFcM3bA)
+
 ## **Hardware installation of the (micro) minimOSD - general tips and tricks**
 * Try to keep your vtx gear (Antenna, vTx, OSD) on the top plate - so it is as far away as possible from the noisy ESCs
 * Get a 470uF 10V capacitor and solder it directly on the 5V input of the micro minimOSD
