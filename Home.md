@@ -100,6 +100,10 @@ Alternatively you can contact me through youtube:
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
   * Did you install a newer version of the KSS FC (not a release, like a pre-release that sometimes floats around)? Try downloading the latest master and install that - otherwise send me a message and the FC version you are using.
 
+* It says "No connection to KISS FC"
+  * The good news: The OSD is running and you are getting video overlay.
+  * The bad news: The OSD does not receive any data from the KISS FC. Try swapping rx and tx wires on either OSD or KISS FC. That usually fixes the issue.
+
 * I get all kinds of weird symbols on my screen
   * You do not have the correct font installed. Upload MW_OSD and connect a battery as described under "Software installation"
 
