@@ -45,7 +45,7 @@ Alternatively you can contact me through youtube:
 * Select the com port in XLoader for your FTDI.
 * Click upload.
 * If you are unsure how to use XLoader, watch this: https://www.youtube.com/watch?v=aD3j_98H0gs
-* Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
+* Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font (first menu item in KISS CONFIG TOOL)
 * Make sure you do not overheat your vTx!!!
 * You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
   * There is NO BATTERY WARNING in the KISS OSD config tool!!!
