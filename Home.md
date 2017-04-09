@@ -37,7 +37,7 @@ Alternatively you can contact me through youtube:
 * WARNING: Keeping your vTx powered for longer periods of time may damage it. Take breaks (don't forget to save) or use a desk fan to create airflow around your vTx to cool it. Thank you.
 
 ### *Windows installation*
-* Go to the Windows folder of the NTSC or PAL version.
+* Go to the Windows folder.
 * Go to the XLoader folder and double click XLoader.exe
 * Connect your FTDI to your OSD. 
   * Impulse RC vTx users: Make sure you connect and disconnect your battery every time you connect the FTDI!
