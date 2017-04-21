@@ -41,7 +41,7 @@ Alternatively you can contact me through youtube:
 * Go to the XLoader folder and double click XLoader.exe
 * Connect your FTDI to your OSD. 
   * Impulse RC vTx users: Make sure you connect and disconnect your battery every time you connect the FTDI!
-* Click on the "..." symbol in XLoader and select the KISS OSD CONFIG tool first.
+* Click on the "..." symbol in XLoader and select the KISS OSD CONFIG tool (.hex file) first.
 * Select the com port in XLoader for your FTDI.
 * Click upload.
 * If you are unsure how to use XLoader, watch this: https://www.youtube.com/watch?v=aD3j_98H0gs
