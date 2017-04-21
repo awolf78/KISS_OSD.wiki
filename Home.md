@@ -119,4 +119,7 @@ Alternatively you can contact me through youtube:
 * The font is small on my screen / I need new glasses, but haven't gotten them yet
   * Go in the KISS OSD menu, go to "DISPLAY", and change the "FONT SIZE" to "LARGE".
 
+* I cannot move some of the OSD items in MOVE ITEMS
+  * Go to RESET and select RESTORE DEFAULTS (need to roll right twice to confirm).
+
 * Still does not work? Contact me by either opening up an [issue](https://github.com/awolf78/KISS_OSD/issues) or [Youtube](https://www.youtube.com/watch?v=XR2UEFcM3bA)
