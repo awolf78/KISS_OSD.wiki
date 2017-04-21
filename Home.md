@@ -33,7 +33,7 @@ Alternatively you can contact me through youtube:
 ## **Software installation**
 
 ### *General notes*
-* The Impulse RC version will NOT WORK on (micro) minimOSD hardware. It simply won't display anything. So please download the appropriate version. Thank you :)
+* The Impulse RC version will NOT WORK on (micro) minimOSD hardware. It simply won't display anything. So please download the appropriate version from: https://github.com/awolf78/KISS_OSD/releases
 * WARNING: Keeping your vTx powered for longer periods of time may damage it. Take breaks (don't forget to save) or use a desk fan to create airflow around your vTx to cool it. Thank you.
 
 ### *Windows installation*
