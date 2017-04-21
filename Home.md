@@ -50,6 +50,7 @@ Alternatively you can contact me through youtube:
 * You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
   * There is NO BATTERY WARNING in the KISS OSD config tool!!!
   * The Wattmeter and RSSI are just "placeholders" in the config tool. They do work in the "real" KISS OSD.
+  * This will give you a good idea how the config tool works: https://www.youtube.com/watch?v=fGuI5hb06yE&t=1s
 * In the same manner as explained above using XLoader to flash KISS OSD.
 * All done! Now, let's go fly :)
 
@@ -71,6 +72,8 @@ Alternatively you can contact me through youtube:
 * Make sure you do not overheat your vTx!!!
 * You can make a quick test flight with the KISS OSD config tool. Just to make sure you are happy with everything. But you should not use it in the long run as it is missing a lot of features of the "real" KISS OSD.
   * There is NO BATTERY WARNING in the KISS OSD config tool!!!
+  * The Wattmeter and RSSI are just "placeholders" in the config tool. They do work in the "real" KISS OSD.
+  * This will give you a good idea how the config tool works: https://www.youtube.com/watch?v=fGuI5hb06yE&t=1s
 * In the same manner as explained above using Arduino to flash KISS OSD (KISS OSD.ino).
 * All done! Now, let's go fly :)
 
