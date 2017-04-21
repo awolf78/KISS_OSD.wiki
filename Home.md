@@ -74,6 +74,7 @@ Alternatively you can contact me through youtube:
 * All done! Now, let's go fly :)
 
 ## **Setup of KISS OSD**
+* Take 5 minutes and watch the video for the config tool: https://www.youtube.com/watch?v=fGuI5hb06yE&t=1s
 * Digital Volume (DV) control to make the OSD more or less busy:
   * On your radio, set the DV control (also called knob) to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. 
   * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being volume all the way down, and 2000 all the way up.
