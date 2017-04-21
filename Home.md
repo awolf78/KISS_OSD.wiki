@@ -10,7 +10,7 @@ Alternatively you can contact me through youtube:
 * Get a 470uF 10V capacitor and solder it directly on the 5V input of the micro minimOSD
   * Why? The MAX7456 chip is very sensitive to voltage drops and you can loose the OSD (happened to me when I landed or crashed)
   * If all else fails: You can try to manually recovery the OSD by moving both sticks to the bottom left for about 3-5 seconds. If the OSD managed to recover, you can see the menu. Only works with V2.1 and higher.
-* Avoid ground loops. Don't be lazy, solder on the ground as shown below. vTx, camera and OSD have to be on the same ground - anything else won't work or won't look pretty.
+* Avoid ground loops. Although this does not completely match the diagram below, I strongly recommend using the 5V supply from the vTx as a power source for the micro minimOSD. Only do this on the micro version! The non-micro minimOSD pulls too much power and might fry your vTx. With the micro minimOSD: not a problem.
 * Solder right angle pins on the update pins (DTR, RX, TX, etc.). This will make it much easier to update the OSD with new FW in the future. Attach it on the top plate in a way so you can plug in your FTDI easily. 
 
 ![](http://kiss.flyduino.net/wp-content/uploads/2016/04/KISSFC_OSD.jpg)
