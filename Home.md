@@ -95,10 +95,12 @@ Alternatively you can contact me through youtube:
 
 * RSSI setup
   * The basic idea is that RSSI will be transmitted over a radio channel back to the KISS FC (and then finally to the OSD)
+  * RSSI does not work in the config tool - it just displays a place holder with 0DB.
   * FrSky telemetry users (X4R, XSR, etc.) read here:
-    * Before you click on the link below: At some point he wants to change the weight to 200 and -100. Leave it at 100 and 0.
+    * Before you click on the link below: At some point he wants to change the weight to 200 and offset -100. Leave it at weight 100 and offset 0.
     * https://oscarliang.com/rssi-ppm-channel-taranis/
-    * After you setup the RSSI transmission over a radio channel, configure the same AUX channel in the config tool (DISPLAY->RSSI CHAN.) - done!
+    * After you setup the RSSI transmission over a radio channel, configure the same AUX channel in the config tool (DISPLAY->RSSI CHAN.)
+    * In KISS OSD (RSSI does not work in config tool), double check the RSSI value with the telemetry value on your radio. It needs to be as close as possible, correct it with the offset. In my case I had to change to 1, others had to change to -1.
   * FrSky XM+ users read here:
     * You need to flash your XM+ with an official firmware from FrSky which transmits RSSI over channel 8 (=AUX4)
     * Keep in mind that after flashing the firmware to your XM+ you cannot use channel 8 for any other purposes any more - unless you flash back to the original firmware (also available on FrSky website)
