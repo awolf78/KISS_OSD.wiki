@@ -93,6 +93,18 @@ Alternatively you can contact me through youtube:
   * Once the battery reaches a certain percentage it will start blinking in the lower half of the screen.
     * You can turn this on and off under "BATTERY" in the OSD menu and you can change the percentage.  
 
+* RSSI setup
+  * The basic idea is that RSSI will be transmitted over a radio channel back to the KISS FC (and then finally to the OSD)
+  * FrSky telemetry users (X4R, XSR, etc.) read here:
+    * Before you click on the link below: At some point he wants to change the weight to 200 and -100. Leave it at 100 and 0.
+    * https://oscarliang.com/rssi-ppm-channel-taranis/
+    * After you setup the RSSI transmission over a radio channel, configure the same AUX channel in the config tool (DISPLAY->RSSI CHAN.) - done!
+  * FrSky XM+ users read here:
+    * You need to flash your XM+ with an official firmware from FrSky which transmits RSSI over channel 8 (=AUX4)
+    * Keep in mind that after flashing the firmware to your XM+ you cannot use channel 8 for any other purposes any more - unless you flash back to the original firmware (also available on FrSky website)
+  * You do not wish to use RSSI or your radio cannot transmit RSSI over an AUX channel:
+    * In the config tool, go to DISPLAY->RSSI CHAN. and roll left until it says "off". 
+
 * Tuning
   * Please take a special note that this feature will only work with KISS FC versions v1.2 or later!
   * Please do not change the PIDs/Rates if you do not know what they are and what they are doing.
