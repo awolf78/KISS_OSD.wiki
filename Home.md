@@ -84,7 +84,8 @@ Alternatively you can contact me through youtube:
   * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being volume all the way down, and 2000 all the way up.
   * Enter the menu on the KISS OSD (yaw left for more than 3 seconds). Go to "DISPLAY" and select the appropriate channel (AUX1 = channel 5, AUX2 = 6, etc.).
   * Go "BACK" and select "SAVE+EXIT".
-  * Now you should be able to display more or less OSD items by turning the DV control. 
+  * Now you should be able to display more or less OSD items by turning the DV control.
+  * If you do not wish to use a radio channel or you want to use a fixed set of OSD items set the "DV CHANNEL" to "FIXED" (keep rolling to the left). Then the "CHANGE ORDER" menu item in the main menu changes to "SET ITEMS" and you can turn them on and off individually. 
 
 * Battery setup
   * Yaw to the right and hold. Roll right or left to select the battery size you are running.
