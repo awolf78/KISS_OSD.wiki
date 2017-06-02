@@ -85,7 +85,7 @@ Alternatively you can contact me through youtube:
   * Enter the menu on the KISS OSD (yaw left for more than 3 seconds). Go to "DISPLAY" and select the appropriate channel (AUX1 = channel 5, AUX2 = 6, etc.).
   * Go "BACK" and select "SAVE+EXIT".
   * Now you should be able to display more or less OSD items by turning the DV control.
-  * If you do not wish to use a radio channel or you want to use a fixed set of OSD items set the "DV CHANNEL" to "FIXED" (keep rolling to the left). Then the "CHANGE ORDER" menu item in the main menu changes to "SET ITEMS" and you can turn them on and off individually. 
+  * If you do not wish to use a radio channel or you want to use a fixed set of OSD items set the "DV CHANNEL" to "FIXED" (keep rolling to the right). Then the "CHANGE ORDER" menu item in the main menu changes to "SET ITEMS" and you can turn them on and off individually. 
 
 * Battery setup
   * Yaw to the right and hold. Roll right or left to select the battery size you are running.
