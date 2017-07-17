@@ -79,10 +79,10 @@ Alternatively you can contact me through youtube:
 
 ## **Setup of KISS OSD**
 * Take 5 minutes and watch the video for the config tool: https://www.youtube.com/watch?v=fGuI5hb06yE&t=1s
-* Digital Volume (DV) control to make the OSD more or less busy:
-  * On your radio, set the DV control (also called knob) to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. 
-  * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being volume all the way down, and 2000 all the way up.
-  * Enter the menu on the KISS OSD (yaw left for more than 3 seconds). Go to "DISPLAY" and select the appropriate channel (AUX1 = channel 5, AUX2 = 6, etc.).
+* Making your OSD more or less busy:
+  * On your radio, set preferably a rotary knob to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. Switch works two, but limits you to two or three display options (depending if it is a 2 or 3 position switch).
+  * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being all the way down, and 2000 all the way up.
+  * Enter the menu on the KISS OSD (yaw left for more than 3 seconds). Go to "DISPLAY" and select the appropriate channel under "REDUCE ITEMS" (used to be "DV CHANNEL") (AUX1 = channel 5, AUX2 = 6, etc.).
   * Go "BACK" and select "SAVE+EXIT".
   * Now you should be able to display more or less OSD items by turning the DV control.
   * If you do not wish to use a radio channel or you want to use a fixed set of OSD items set the "REDUCE ITEMS" (used to be "DV CHANNEL") to "FIXED" (keep rolling to the right). Then the "CHANGE ORDER" menu item in the main menu changes to "SET ITEMS" and you can turn them on and off individually. 
