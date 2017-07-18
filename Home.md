@@ -109,11 +109,17 @@ Alternatively you can contact me through youtube:
     * In the config tool, go to DISPLAY->RSSI CHAN. and roll left until it says "off".
 
 * Timer
-  * The timer has 3 modes: "RESET", "AUTO" and "RACE"
+  * The timer has 3 modes: "RESET", "AUTO" and "RACE". You can change the modes in the main menu of the KISS OSD.
   * The "air timer" is now on by default. The timer will only start counting when you arm and apply at least 5% throttle.
   * RESET: Every time you disarm and arm again, the timer will reset to zero. However in the stat page the total time will be shown.
   * AUTO (default): The timer will stop when you disarm and continue when you arm (and apply >5% throttle)
   * RACE: Once you arm and apply >5% throttle the timer will keep on running. At 1:50 it will start flashing.  
+
+* MAH correction
+  * You can correct the mAh consumption for each ESC. In KISS OSD, go to BATTERY->MAH CORRECTION
+  * Default for each ESC is 100%. That is the original, uncorrected value.
+  * To increase the mAh of a certain ESC by e.g. 10%, simply increase that ESC to 110%.
+  * To increase the total mAh by e.g. 10%, simply increase all ESCs to 110%.
 
 * Tuning
   * Please take a special note that this feature will only work with KISS FC versions v1.2 or later!
