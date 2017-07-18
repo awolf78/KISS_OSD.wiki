@@ -115,7 +115,7 @@ Alternatively you can contact me through youtube:
   * AUTO (default): The timer will stop when you disarm and continue when you arm (and apply >5% throttle)
   * RACE: Once you arm and apply >5% throttle the timer will keep on running. At 1:50 it will start flashing.  
 
-* MAH correction
+* mAh correction
   * You can correct the mAh consumption for each ESC. In KISS OSD, go to BATTERY->MAH CORRECTION
   * Default for each ESC is 100%. That is the original, uncorrected value.
   * To increase the mAh of a certain ESC by e.g. 10%, simply increase that ESC to 110%.
