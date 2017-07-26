@@ -56,7 +56,7 @@ Alternatively you can contact me through youtube:
 
 
 ### *Oldskool = Other OS installation*
-* Download and install Arduino 1.8.2
+* Download and install Arduino 1.8.x (higher versions probably work too)
   * KISS OSD V2.0 users: It will ask you to uninstall 1.0.5. Please do so and install the new version.
   * There might be a newer version available. You can try using that too, but if you get compile errors, you have to go back to the one posted.
 * Go to the Other OS folder of the NTSC or PAL version.
