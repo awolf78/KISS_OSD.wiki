@@ -66,8 +66,11 @@ Alternatively you can contact me through youtube:
   * Steele PDB users: Don't forget to unplug the port 2 from the KISS FC and connect a battery every time you connect the FTDI!
 * Go to the KISS OSD CONFIG TOOL folder and open KISS OSD CONFIG TOOL.ino
 * Once Arduino has loaded, select the following options in Arduino:
-  * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
-  * Select "ATmega 328 (5V, 16Mhz) under Tools->Processor
+  * SteelePDB users
+      * Select "Arduino/Genuino Uno) under Tools->Board in Arduino
+  * Everyone else
+      * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
+      * Select "ATmega 328 (5V, 16Mhz) under Tools->Processor
   * Select the COM port for your FTDI under Tools->Port
   * Select Sketch->Upload to upload to the OSD
 * Now that we have flashed the KISS OSD config tool, connect a battery, turn on your goggles and your radio and start configuring the OSD. The minimum you would have to do is update the font.
