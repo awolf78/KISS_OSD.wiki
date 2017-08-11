@@ -67,7 +67,7 @@ Alternatively you can contact me through youtube:
 * Go to the KISS OSD CONFIG TOOL folder and open KISS OSD CONFIG TOOL.ino
 * Once Arduino has loaded, select the following options in Arduino:
   * SteelePDB users
-      * Select "Arduino/Genuino Uno) under Tools->Board in Arduino
+      * Select "Arduino/Genuino Uno" under Tools->Board in Arduino
   * Everyone else
       * Select "Arduino Pro or Pro mini" under Tools->Board in Arduino
       * Select "ATmega 328 (5V, 16Mhz) under Tools->Processor
