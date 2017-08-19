@@ -42,6 +42,7 @@ Alternatively you can contact me through youtube:
 * Connect your FTDI to your OSD. 
   * Impulse RC vTx users: Make sure you connect and disconnect your battery every time you connect the FTDI!
   * Steele PDB users: Don't forget to unplug the port 2 from the KISS FC and connect a battery every time you connect the FTDI!
+    * Make sure "Uno (ATMEGA328)" is selected under "Device" in Xloader.
 * Click on the "..." symbol in XLoader and select the KISS OSD CONFIG tool (.hex file) first.
 * Select the com port in XLoader for your FTDI.
 * Click upload.
