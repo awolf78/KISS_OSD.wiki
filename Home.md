@@ -86,7 +86,7 @@ Alternatively you can contact me through youtube:
 ## **Setup of KISS OSD**
 * Take 5 minutes and watch the video for the config tool: https://www.youtube.com/watch?v=fGuI5hb06yE&t=1s
 * General control
-  * To change any value (PIDs, Rates, any setting with a number) use Roll Left/Right. Fine adjustment: Yaw left/right. Do not use Yaw if use Yaw for arming!!!
+  * To change any value (PIDs, Rates, any setting with a number) use Roll Left/Right. Fine adjustment: Yaw left/right. Do not use Yaw if you use Yaw for arming!!!
 * Making your OSD more or less busy:
   * On your radio, set preferably a rotary knob to a channel which is not used (must be between 5 and 8). If you are using the ever popular Taranis, you have two. Switch works two, but limits you to two or three display options (depending if it is a 2 or 3 position switch).
   * Double check on your radio and KISS GUI that the servo way for the DV control moves between 0 and 2000, with 0 being all the way down, and 2000 all the way up.
