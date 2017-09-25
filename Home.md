@@ -138,7 +138,7 @@ Alternatively you can contact me through youtube:
 * XLoader does not upload FW
   * Did you select the correct COM port?
   * Did you select the right "Device" in XLoader? Please double check in the instructions further up.
-  * SteelePDB: Did you install the latest FTDI drivers? 
+  * SteelePDB: Did you install the latest FTDI drivers? https://www.pololu.com/docs/0J7
 * OSD does not display anything
   * Did you use the correct version (NTSC or PAL)?
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
