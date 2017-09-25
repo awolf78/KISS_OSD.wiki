@@ -135,6 +135,10 @@ Alternatively you can contact me through youtube:
   * Once (or if) the updated KISS FC FW comes out, you will hear one or more beep(s) (if you have a buzzer connected to the KISS FC) after selecting SAVE+EXIT" on the KISS OSD. That confirms that the KISS FC has received the changes and saved them. You might get a message on the OSD "SAVING PLEASE WAIT...". Please wait until the message disappears before arming again.
 
 ## **Troubleshooting**
+* XLoader does not upload FW
+  * Did you select the correct COM port?
+  * Did you select the right "Device" in XLoader? Please double check in the instructions further up.
+  * SteelePDB: Did you install the latest FTDI drivers? 
 * OSD does not display anything
   * Did you use the correct version (NTSC or PAL)?
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
