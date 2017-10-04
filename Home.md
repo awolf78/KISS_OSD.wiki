@@ -149,7 +149,7 @@ Alternatively you can contact me through youtube:
   * The bad news: The OSD does not receive any data from the KISS FC. Try swapping rx and tx wires on either OSD or KISS FC. That usually fixes the issue.
 
 * I get all kinds of weird symbols on my screen
-  * You do not have the correct font installed. Upload MW_OSD and connect a battery as described under "Software installation"
+  * You do not have the correct font installed. Flash the config tool and update the font.
 
 * OSD works, but most of my stats are zero
   * Does your ESC telemetry work? 
