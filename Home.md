@@ -161,4 +161,4 @@ Alternatively you can contact me through youtube:
 * I cannot move some of the OSD items in MOVE ITEMS
   * Go to RESET and select RESTORE DEFAULTS (need to roll right twice to confirm).
 
-* Still does not work? Contact me by either opening up an [issue](https://github.com/awolf78/KISS_OSD/issues) or [Youtube](https://www.youtube.com/watch?v=XR2UEFcM3bA)
+* Still does not work? Contact me by either opening up an [issue](https://github.com/awolf78/KISS_OSD/issues) or [Youtube](https://www.youtube.com/watch?v=XR2UEFcM3bA) or [RC Groups](https://www.rcgroups.com/forums/showthread.php?2806289-KISS-OSD-Firmware-new-versions-posted-here/)
