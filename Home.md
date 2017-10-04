@@ -140,7 +140,6 @@ Alternatively you can contact me through youtube:
   * Did you select the right "Device" in XLoader? Please double check in the instructions further up.
   * SteelePDB: Did you install the latest FTDI drivers? https://www.pololu.com/docs/0J7
 * OSD does not display anything
-  * Did you use the correct version (NTSC or PAL)?
   * Did you turn the logger on in the KISS FC configuration? Then the OSD will not work.
   * Did you install a newer version of the KSS FC (not a release, like a pre-release that sometimes floats around)? Try downloading the latest master and install that - otherwise send me a message and the FC version you are using.
 
@@ -153,7 +152,7 @@ Alternatively you can contact me through youtube:
 
 * OSD works, but most of my stats are zero
   * Does your ESC telemetry work? 
-  * Are you using KISS 24RE ESCs? 
+  * Are you using KISS 24RE or BlHeli32 ESCs? 
   * Do you have the telemetry wires connected and are they working?
 
 * The font is small on my screen / I need new glasses, but haven't gotten them yet
