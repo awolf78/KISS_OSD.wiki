@@ -149,7 +149,7 @@ Alternatively you can contact me through youtube:
 
 * It says "No connection to KISS FC"
   * The good news: The OSD is running and you are getting video overlay.
-  * The bad news: The OSD does not receive any data from the KISS FC. Try swapping rx and tx wires on either OSD or KISS FC. That usually fixes the issue.
+  * The bad news: The OSD does not receive any data from the KISS FC. Try swapping rx and tx wires on either OSD or KISS FC. That usually fixes the issue. SteelePDB users: Check if you have accidentally bent the pins of the plugs on both SteelePDB and KISS FC side.
 
 * I get all kinds of weird symbols on my screen
   * You do not have the correct font installed. Flash the config tool and update the font.
