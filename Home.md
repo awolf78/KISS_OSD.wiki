@@ -118,7 +118,7 @@ Alternatively you can contact me through youtube:
   * Crossfire and other RSSI
     * For Crossfire, please follow the directions for FrSky telemetry above, except:
        * You need to send RQLY instead of RSSI on an RC channel (link to Oscar Liang's page)
-    * Adjust RSSI min and max in the config tool (for Crossfire 1000 min and 2000 max seemed to work)
+    * Adjust RSSI min and max in the config tool (for Crossfire 1000 min and 2000 max seemed to work. Some users reported 0 min and 2000 max)
 
 * Timer
   * The timer has 3 modes: "RESET", "AUTO" and "RACE". You can change the modes in the main menu of the KISS OSD.
