@@ -111,7 +111,7 @@ Alternatively you can contact me through youtube:
     * After you setup the RSSI transmission over a radio channel, configure the same AUX channel in the config tool (DISPLAY->RSSI CHAN.)
     * In KISS OSD (RSSI does not work in config tool), double check the RSSI value with the telemetry value on your radio. It needs to be as close as possible, correct it with the offset. In my case I had to change to 1, others had to change to -1.
   * FrSky XM+ users read here:
-    * You need to flash your XM+ with an official firmware from FrSky which transmits RSSI over channel 8 (=AUX4) http://www.frsky-rc.com/download/view.php?sort=&down=380&file=Firmware-XM%20PLUS
+    * You need to flash your XM+ with an official firmware from FrSky which transmits RSSI over channel 8 (=AUX4) https://www.frsky-rc.com/xm-plus-mini-sbus-non-telemetry-full-range/
     * Keep in mind that after flashing the firmware to your XM+ you cannot use channel 8 for any other purposes any more - unless you flash back to the original firmware (also available on FrSky website)
   * You do not wish to use RSSI or your radio cannot transmit RSSI over an AUX channel:
     * In the config tool, go to DISPLAY->RSSI CHAN. and roll left until it says "off".
